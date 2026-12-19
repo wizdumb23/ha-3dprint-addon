@@ -1,5 +1,5 @@
 # https://developers.home-assistant.io/docs/add-ons/configuration#add-on-dockerfile
-FROM ghcr.io/maziggy/bambuddy:daily@sha256:7442fb7aebcf84a406c2d6a3f6d72ed7828c1a4ed4b0882d32a83d76835f6dce AS builder
+FROM ghcr.io/maziggy/bambuddy:daily@sha256:631a735207c03916d4a4ac72f466d8d564b038ef6506549e6c3ce75f714bcfce AS builder
 FROM ghcr.io/home-assistant/base-python:3.14-alpine3.23
 
 LABEL org.opencontainers.image.title="Home Assistant Add-on: Bambuddy add-on (DAILY)"
